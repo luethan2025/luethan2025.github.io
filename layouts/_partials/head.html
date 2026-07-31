@@ -2,7 +2,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>
-    {{ if .IsHome }}{{ .Site.Title }}{{ else if eq .Kind "404" }}Page not found{{ else }}{{ .Title }}{{ end }}
+    {{ if .IsHome }}{{ .Site.Title }}{{ else if eq .Kind "404" }}Page not
+    found{{ else }}{{ .Title }}{{ end }}
   </title>
 
   {{ $styles := resources.Get "/css/style.css" }} {{ $styles = $styles |
