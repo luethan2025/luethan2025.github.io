@@ -1,3 +1,3 @@
 ---
-title: "Coursework"
+title: 'Coursework'
 ---
