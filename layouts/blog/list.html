@@ -7,7 +7,9 @@
     </div>
   </section>
 
-  {{ $posts := where .Site.RegularPages "Type" "post" }} {{ if $posts }}
+  <!-- Blog -->
+  {{ $posts := where .Site.RegularPages "Params.topics" "intersect" (slice
+  "post") }} {{ if $posts }}
   <section class="mb-8">
     <ul>
       {{ range $posts }}
