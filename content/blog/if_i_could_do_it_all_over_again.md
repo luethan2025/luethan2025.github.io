@@ -31,6 +31,7 @@ topics: ['post']
 | 16-385: Computer Vision                                    |   12 |
 | 36-225: Introduction to Probability Theory                 |    9 |
 | XX-XXX: CIT General Ed                                     | 9-12 |
+| 39-210: Experimental Learning I                            |    0 |
 
 | Spring Semester                                        |      |
 | :----------------------------------------------------- | ---: |
@@ -38,6 +39,7 @@ topics: ['post']
 | 18-290: Signals and Systems                            |   12 |
 | 18-461: Introduction to Machine Learning for Engineers |   12 |
 | XX-XXX: CIT General Ed                                 | 9-12 |
+| 39-220: Experimental Learning II                       |    0 |
 
 ### Junior Year
 
@@ -47,6 +49,7 @@ topics: ['post']
 | 11-442: Search Engines                         |    9 |
 | 11-485: Introduction to Deep Learning          |    9 |
 | XX-XXX: CIT General Ed                         | 9-12 |
+| 39-310: Experimental Learning III              |    0 |
 
 | Spring Semester               |      |
 | :-----------------------------| ---: |
