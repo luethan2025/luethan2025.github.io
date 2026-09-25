@@ -11,6 +11,7 @@ topics: ['post']
 | 15-112: Fundamentals of Programming and Computer Science    |   12 |
 | 33-142: Physics II for Engineering and Physics Students     |   12 |
 | XX-XXX: CIT General Ed                                      | 9-12 |
+| XX-XXX: CIT General Ed                                      | 9-12 |
 
 | Spring Semester                              |                            |
 | :------------------------------------------- | -------------------------: |
