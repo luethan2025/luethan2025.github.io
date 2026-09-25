@@ -3,6 +3,8 @@ title: If I could do it all over again
 topics: ['post']
 ---
 
+*Minimum total units required for the BS in ECE: 379*
+
 ### Freshman Year
 
 | Fall Semester                                               |      |
