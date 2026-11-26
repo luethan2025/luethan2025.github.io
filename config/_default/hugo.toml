@@ -14,8 +14,8 @@ title = 'Ethan Lu'
     weight = 2
 
   [[menu.main]]
-    name = "coursework"
-    url = "/coursework"
+    name = "courses"
+    url = "/courses"
     weight = 3
   
   [[menu.main]]
