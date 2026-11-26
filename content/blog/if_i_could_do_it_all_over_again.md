@@ -18,8 +18,8 @@ topics: ['post']
 | Spring Semester                              |                            |
 | :------------------------------------------- | -------------------------: |
 | XX-XXX: Introductory Engineering Elective    |                         12 |
-| 15-122: Principles of Imperative Computation | 12 (was 10 in Spring 2022) |
-| 21-127: Concepts of Mathematics              | 12 (was 10 in Spring 2022) |
+| 15-122: Principles of Imperative Computation |                12 (was 10) |
+| 21-127: Concepts of Mathematics              |                12 (was 10) |
 | First-Year Writing Mini 1                    |                        4.5 |
 | First-Year Writing Mini 2                    |                        4.5 |
 
