@@ -19,14 +19,9 @@ title = 'Ethan Lu'
     weight = 3
   
   [[menu.main]]
-    name = "gallery"
-    url = "/gallery"
+    name = "highlights"
+    url = "/highlights"
     weight = 4
-
-  [[menu.main]]
-    name = "projects"
-    url = "/projects"
-    weight = 5
 
 [caches]
   [caches.images]
