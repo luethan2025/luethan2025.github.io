@@ -3,7 +3,7 @@ title: If I could do it all over again
 topics: ['post']
 ---
 
-*Minimum total units required for the BS in ECE: 379*
+_Minimum total units required for the BS in ECE: 379_
 
 ### Freshman Year
 
@@ -15,13 +15,13 @@ topics: ['post']
 | XX-XXX: CIT General Ed                                      | 9-12 |
 | XX-XXX: CIT General Ed                                      | 9-12 |
 
-| Spring Semester                              |                            |
-| :------------------------------------------- | -------------------------: |
-| XX-XXX: Introductory Engineering Elective    |                         12 |
-| 15-122: Principles of Imperative Computation |                12 (was 10) |
-| 21-127: Concepts of Mathematics              |                12 (was 10) |
-| First-Year Writing Mini 1                    |                        4.5 |
-| First-Year Writing Mini 2                    |                        4.5 |
+| Spring Semester                              |             |
+| :------------------------------------------- | ----------: |
+| XX-XXX: Introductory Engineering Elective    |          12 |
+| 15-122: Principles of Imperative Computation | 12 (was 10) |
+| 21-127: Concepts of Mathematics              | 12 (was 10) |
+| First-Year Writing Mini 1                    |         4.5 |
+| First-Year Writing Mini 2                    |         4.5 |
 
 ### Sophomore Year
 
@@ -54,7 +54,7 @@ topics: ['post']
 | 39-310: Experimental Learning III              |    0 |
 
 | Spring Semester               |      |
-| :-----------------------------| ---: |
+| :---------------------------- | ---: |
 | 10-423: Generative AI         |   12 |
 | 15-362: Computer Graphics     |   12 |
 | XX-XXX: Math/Science Elective | 9-12 |
