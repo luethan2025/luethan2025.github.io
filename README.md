@@ -24,39 +24,3 @@ $ npm install
 | :----------------- | -----------------------------------------------------------: |
 | `npm run dev`      |                  Starts local dev server at `localhost:1313` |
 | `npm run prettier` | Formats project files using [Prettier](https://prettier.io/) |
-
-## Housekeeping
-
-### Removing Unwanted Deployment
-
-To list out all the deployments, run the following command:
-
-```console
-gh api \
-  --method GET \
-  -H "Accept: application/vnd.github+json" \
-  -H "X-GitHub-Api-Version: 2022-11-28" \
-  /repos/luethan2025/luethan2025.github.io/deployments
-```
-
-You will get all the deployments for this repository.
-
-```console
-[
-  {
-    "url": "https://api.github.com/repos/{username}/{repo}/deployments/{id}",
-    "id": {id},
-    ...
-  }
-]
-```
-
-From this list, pick the `id` you want to remove and run the command below:
-
-```console
-gh api \
-  --method DELETE \
-  -H "Accept: application/vnd.github+json" \
-  -H "X-GitHub-Api-Version: 2022-11-28" \
-  /repos/luethan2025/luethan2025.github.io/deployments/{id}
-```
