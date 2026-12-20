@@ -1,16 +1,23 @@
-{{ define "main" }}
+{{ define "main" }} {{ $videoURL := "/videos/smol/smol-ame.mp4" | relURL }}
 <div class="container mx-auto px-4 py-8 max-w-prose">
   <section class="mb-8">
     <h2 class="text-xl font-bold text-gray-900 mb-4">Datasets</h2>
     <div class="space-y-8">
       <article class="flex flex-col md:flex-row gap-8 items-start">
-        <img
-          src="/images/404/doodling.png"
-          title="doodling"
-          alt="doodling"
+        <video
+          src="{{ $videoURL }}"
+          muted
+          loop
+          playsinline
+          preload="metadata"
           class="object-cover rounded-lg border border-gray-300"
           style="width: 210px; height: 120px"
-        />
+          onmouseover="this.play()"
+          onmouseout="
+            this.pause();
+            this.currentTime = 0;
+          "
+        ></video>
         <div>
           <p class="text-base font-bold">hololive English Smol</p>
           <p class="text-base"></p>
