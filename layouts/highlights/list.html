@@ -1,7 +1,8 @@
-{{ define "main" }} {{ $videoFiles := sort (readDir "static/videos/smol") "Name"
-}} {{ $videoURLs := slice }} {{ range $videoFiles }} {{ if and (not .IsDir)
-(strings.HasSuffix .Name ".mp4") }} {{ $videoURLs = $videoURLs | append (printf
-"/videos/smol/%s" .Name | relURL) }} {{ end }} {{ end }}
+{{ define "main" }} {{ $cycle := "js/cycle.js" | relURL }} {{ $videoFiles :=
+sort (readDir "static/videos/smol") "Name" }} {{ $videoURLs := slice }} {{ range
+$videoFiles }} {{ if and (not .IsDir) (strings.HasSuffix .Name ".mp4") }} {{
+$videoURLs = $videoURLs | append (printf "/videos/smol/%s" .Name | relURL) }} {{
+end }} {{ end }}
 <div class="container mx-auto px-4 py-8 max-w-prose">
   <section class="mb-8">
     <h2 class="text-xl font-bold text-gray-900 mb-4">Datasets</h2>
@@ -9,6 +10,7 @@
       <article class="flex flex-col md:flex-row gap-8 items-start">
         <video
           id="hololive-English-Smol"
+          data-videos="{{ $videoURLs | jsonify }}"
           muted
           autoplay
           loop
@@ -46,22 +48,5 @@
     <h2 class="text-xl font-bold text-gray-900 mb-4">Other Artifacts</h2>
   </section>
 </div>
-<script>
-  const smolVideos = {{ $videoURLs | jsonify | safeJS }};
-  const smolVideo = document.getElementById("hololive-English-Smol");
-  if (smolVideos.length > 0 && smolVideo) {
-    const storageKey = "hololive-English-Smol";
-    const savedIndex = Number(localStorage.getItem(storageKey));
-    const index =
-      Number.isInteger(savedIndex) && savedIndex >= 0
-        ? savedIndex % smolVideos.length
-        : 0;
-
-    smolVideo.src = smolVideos[index];
-    localStorage.setItem(
-      storageKey,
-      String((index + 1) % smolVideos.length),
-    );
-  }
-</script>
+<script src="{{ $cycle }}" defer></script>
 {{ end }}
