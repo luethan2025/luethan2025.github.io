@@ -7,7 +7,7 @@ end }} {{ end }}
   <section class="mb-8">
     <h2 class="text-xl font-bold text-gray-900 mb-4">Datasets</h2>
     <div class="space-y-8">
-      <article class="flex flex-col md:flex-row gap-8 items-start">
+      <article class="flex flex-col md:flex-row gap-8 items-stretch">
         <video
           id="hololive-English-Smol"
           data-videos="{{ $videoURLs | jsonify }}"
@@ -19,9 +19,26 @@ end }} {{ end }}
           class="object-cover rounded-lg border border-gray-300"
           style="width: 210px; height: 120px"
         ></video>
-        <div>
-          <p class="text-base font-bold">hololive English Smol</p>
-          <p class="text-base"></p>
+        <div class="flex flex-col justify-between">
+          <div>
+            <p class="text-base font-bold">hololive English Smol</p>
+            <p class="text-base"></p>
+          </div>
+          <p class="text-base">
+            <a
+              href="https://huggingface.co/collections/luethan2025/hololive-english-smol-checkpoints"
+              class="text-blue-500 hover:underline"
+            >
+              Models
+            </a>
+            |
+            <a
+              href="https://huggingface.co/collections/luethan2025/hololive-english-smol"
+              class="text-blue-500 hover:underline"
+            >
+              Data
+            </a>
+          </p>
         </div>
       </article>
     </div>
