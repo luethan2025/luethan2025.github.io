@@ -1,8 +1,12 @@
-{{ define "main" }} {{ $cycle := "js/cycle.js" | relURL }} {{ $videoFiles :=
-sort (readDir "static/videos/smol") "Name" }} {{ $videoURLs := slice }} {{ range
-$videoFiles }} {{ if and (not .IsDir) (strings.HasSuffix .Name ".mp4") }} {{
-$videoURLs = $videoURLs | append (printf "/videos/smol/%s" .Name | relURL) }} {{
-end }} {{ end }}
+{{ define "main" }} {{ $cycle := "js/cycle.js" | relURL }} {{ $smolVideoFiles :=
+sort (readDir "static/videos/smol") "Name" }} {{ $smolVideoURLs := slice }} {{
+range $smolVideoFiles }} {{ if and (not .IsDir) (strings.HasSuffix .Name ".mp4")
+}} {{ $smolVideoURLs = $smolVideoURLs | append (printf "/videos/smol/%s" .Name |
+relURL) }} {{ end }} {{ end }} {{ $vocaloidVideoFiles := sort (readDir
+"static/videos/vocaloid") "Name" }} {{ $vocaloidVideoURLs := slice }} {{ range
+$vocaloidVideoFiles }} {{ if and (not .IsDir) (strings.HasSuffix .Name ".mp4")
+}} {{ $vocaloidVideoURLs = $vocaloidVideoURLs | append (printf
+"/videos/vocaloid/%s" .Name | relURL) }} {{ end }} {{ end }}
 <div class="container mx-auto px-4 py-8 max-w-prose">
   <section class="mb-8">
     <h2 class="text-xl font-bold text-gray-900 mb-4">Datasets</h2>
@@ -10,7 +14,7 @@ end }} {{ end }}
       <article class="flex flex-col md:flex-row gap-8 items-stretch">
         <video
           id="hololive-English-Smol"
-          data-videos="{{ $videoURLs | jsonify }}"
+          data-videos="{{ $smolVideoURLs | jsonify }}"
           muted
           autoplay
           loop
@@ -243,6 +247,46 @@ end }} {{ end }}
             |
             <a
               href="https://huggingface.co/collections/luethan2025/zzz"
+              class="text-blue-500 hover:underline"
+            >
+              Data
+            </a>
+          </p>
+        </div>
+      </article>
+    </div>
+    <br />
+    <div class="space-y-8">
+      <article class="flex flex-col md:flex-row gap-8 items-stretch">
+        <video
+          id="vocaloid"
+          data-videos="{{ $vocaloidVideoURLs | jsonify }}"
+          muted
+          autoplay
+          loop
+          playsinline
+          preload="metadata"
+          class="object-cover rounded-lg border border-gray-300"
+          style="width: 208px; height: 120px"
+        ></video>
+        <div class="flex flex-col justify-between">
+          <div>
+            <p class="text-base font-bold">Vocaloid Plush</p>
+            <p class="text-base">
+              Vocaloid Plush is a collection of high-quality synthetic neural
+              radiance field (NeRF) datasets of popular Vocaloids in plush form.
+            </p>
+          </div>
+          <p class="text-base">
+            <a
+              href="https://huggingface.co/collections/luethan2025/vocaloid-plush-checkpoints"
+              class="text-blue-500 hover:underline"
+            >
+              Models
+            </a>
+            |
+            <a
+              href="https://huggingface.co/collections/luethan2025/vocaloid-plush"
               class="text-blue-500 hover:underline"
             >
               Data
